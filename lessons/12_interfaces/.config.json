@@ -1,0 +1,21 @@
+{
+  "id": "12_interfaces",
+  "title": "Interfaces",
+  "description": "Use an interface to generalize behavior.",
+  "long_description": "",
+  "difficulty": 1,
+  "topics": [],
+  "dependencies": [],
+  "hint": "",
+  "proverb_id": "",
+  "goal": {
+    "type": "test_pass",
+    "tests": [
+      "Test12Interfaces"
+    ]
+  },
+  "constraints": {
+    "editable_lines": [],
+    "forbidden_tokens": []
+  }
+}

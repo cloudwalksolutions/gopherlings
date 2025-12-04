@@ -1,0 +1,21 @@
+{
+  "id": "24_godog",
+  "title": "BDD Style Tests",
+  "description": "Write behavior specs with Godog.",
+  "long_description": "",
+  "difficulty": 1,
+  "topics": [],
+  "dependencies": [],
+  "hint": "",
+  "proverb_id": "",
+  "goal": {
+    "type": "test_pass",
+    "tests": [
+      "Test24Godog"
+    ]
+  },
+  "constraints": {
+    "editable_lines": [],
+    "forbidden_tokens": []
+  }
+}

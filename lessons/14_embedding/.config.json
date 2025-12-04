@@ -1,0 +1,21 @@
+{
+  "id": "14_embedding",
+  "title": "Embedding",
+  "description": "Use embedded types for composition.",
+  "long_description": "",
+  "difficulty": 1,
+  "topics": [],
+  "dependencies": [],
+  "hint": "",
+  "proverb_id": "",
+  "goal": {
+    "type": "test_pass",
+    "tests": [
+      "Test14Embedding"
+    ]
+  },
+  "constraints": {
+    "editable_lines": [],
+    "forbidden_tokens": []
+  }
+}

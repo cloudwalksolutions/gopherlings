@@ -1,0 +1,19 @@
+{
+  "id": "06_switch",
+  "title": "Switch",
+  "description": "Match a variable using switch cases.",
+  "long_description": "This lesson teaches switch statements as a cleaner alternative to chained if/else.",
+  "difficulty": 2,
+  "topics": ["switch", "branching"],
+  "dependencies": ["05_if_statements"],
+  "hint": "Use switch val { case \"a\": ... }",
+  "proverb_id": "clear_better_than_clever",
+  "goal": {
+    "type": "test_pass",
+    "tests": ["TestSwitch"]
+  },
+  "constraints": {
+    "editable_lines": ["7-11"],
+    "forbidden_tokens": []
+  }
+}

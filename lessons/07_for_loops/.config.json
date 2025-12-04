@@ -1,0 +1,19 @@
+{
+  "id": "07_for_loops",
+  "title": "For Loops",
+  "description": "Use a for loop to sum values.",
+  "long_description": "This lesson teaches basic for-loop syntax and accumulation patterns.",
+  "difficulty": 2,
+  "topics": ["for", "iteration", "accumulation"],
+  "dependencies": ["06_switch"],
+  "hint": "Use for i := 1; i <= 5; i++ and sum += i",
+  "proverb_id": "little_copying",
+  "goal": {
+    "type": "test_pass",
+    "tests": ["TestSumLoop"]
+  },
+  "constraints": {
+    "editable_lines": ["6-9"],
+    "forbidden_tokens": []
+  }
+}

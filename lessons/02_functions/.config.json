@@ -1,0 +1,19 @@
+{
+  "id": "02_functions",
+  "title": "Functions",
+  "description": "Define a function that returns a greeting.",
+  "long_description": "This lesson teaches how to define a named function in Go. You’ll write a function that takes a string and returns a greeting message.",
+  "difficulty": 2,
+  "topics": ["functions", "return values"],
+  "dependencies": ["01_variables"],
+  "hint": "Use func greet(name string) string { return ... }",
+  "proverb_id": "errors_are_values",
+  "goal": {
+    "type": "test_pass",
+    "tests": ["TestGreet"]
+  },
+  "constraints": {
+    "editable_lines": ["9"],
+    "forbidden_tokens": []
+  }
+}

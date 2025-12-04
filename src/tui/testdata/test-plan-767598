@@ -1,0 +1,10 @@
+lessons:
+    - id: 00_hello_world
+      title: Hello World
+      description: Introduce printing to console
+    - id: 01_variables
+      title: Variables
+      description: Introduce variables
+    - id: 02_functions
+      title: Functions
+      description: Introduce functions

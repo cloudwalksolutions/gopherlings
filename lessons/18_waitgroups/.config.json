@@ -1,0 +1,21 @@
+{
+  "id": "18_waitgroups",
+  "title": "WaitGroups",
+  "description": "Use WaitGroups to wait for goroutines.",
+  "long_description": "",
+  "difficulty": 1,
+  "topics": [],
+  "dependencies": [],
+  "hint": "",
+  "proverb_id": "",
+  "goal": {
+    "type": "test_pass",
+    "tests": [
+      "Test18Waitgroups"
+    ]
+  },
+  "constraints": {
+    "editable_lines": [],
+    "forbidden_tokens": []
+  }
+}

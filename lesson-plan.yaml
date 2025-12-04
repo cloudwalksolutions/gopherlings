@@ -1,0 +1,102 @@
+
+lessons:
+  - id: 00_hello_world
+    title: "Hello, world"
+    description: "Fix the syntax error and print a message."
+
+  - id: 01_variables
+    title: "Variables"
+    description: "Update the values of x and y using Go syntax."
+
+  - id: 02_functions
+    title: "Functions"
+    description: "Write a function that returns a greeting."
+
+  - id: 03_types
+    title: "Types"
+    description: "Fix the mismatched types and make the test pass."
+
+  - id: 04_structs
+    title: "Structs"
+    description: "Define a struct and access its fields."
+
+  - id: 05_if_statements
+    title: "If Statements"
+    description: "Use if/else to control flow based on input."
+
+  - id: 06_switch
+    title: "Switch"
+    description: "Match a variable using switch cases."
+
+  - id: 07_for_loops
+    title: "For Loops"
+    description: "Use a for loop to sum values."
+
+  - id: 08_ranges
+    title: "Ranges"
+    description: "Iterate over a slice using range."
+
+  - id: 09_slices_and_maps
+    title: "Slices & Maps"
+    description: "Manipulate a slice and a map."
+
+  - id: 10_multiple_returns
+    title: "Multiple Returns"
+    description: "Return two values from a function."
+
+  - id: 11_error_values
+    title: "Error Values"
+    description: "Handle an error return in your function."
+
+  - id: 12_interfaces
+    title: "Interfaces"
+    description: "Use an interface to generalize behavior."
+
+  - id: 13_method_receivers
+    title: "Method Receivers"
+    description: "Add a method to your struct."
+
+  - id: 14_embedding
+    title: "Embedding"
+    description: "Use embedded types for composition."
+
+  - id: 15_goroutines
+    title: "Goroutines"
+    description: "Launch multiple concurrent tasks."
+
+  - id: 16_channels
+    title: "Channels"
+    description: "Use channels to coordinate goroutines."
+
+  - id: 17_context
+    title: "Context API"
+    description: "Cancel goroutines using context.WithCancel."
+
+  - id: 18_waitgroups
+    title: "WaitGroups"
+    description: "Use WaitGroups to wait for goroutines."
+
+  - id: 19_select
+    title: "Select Statement"
+    description: "Handle multiple channels with select."
+
+  - id: 20_table_tests
+    title: "Table-Driven Tests"
+    description: "Use subtests with slices of test cases."
+
+  - id: 21_modules
+    title: "Modules"
+    description: "Write a multi-package Go program."
+
+  - id: 22_structured_logging
+    title: "Structured Logging"
+    description: "Log with zerolog using structured data."
+
+  - id: 23_ginkgo
+    title: "Hierarchical Tests"
+    description: "Use Ginkgo and Gomega to organize test suites."
+
+  - id: 24_godog
+    title: "BDD Style Tests"
+    description: "Write behavior specs with Godog."
+

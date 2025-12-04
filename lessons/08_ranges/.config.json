@@ -1,0 +1,19 @@
+{
+  "id": "08_ranges",
+  "title": "Ranges",
+  "description": "Iterate over a slice using range.",
+  "long_description": "This lesson teaches the range keyword for iterating over collections.",
+  "difficulty": 2,
+  "topics": ["range", "for", "iteration"],
+  "dependencies": ["07_for_loops"],
+  "hint": "Use for _, n := range nums and print n",
+  "proverb_id": "clear_better_than_clever",
+  "goal": {
+    "type": "test_pass",
+    "tests": ["TestRange"]
+  },
+  "constraints": {
+    "editable_lines": ["6-9"],
+    "forbidden_tokens": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "15_goroutines",
+  "title": "Goroutines",
+  "description": "Launch multiple concurrent tasks.",
+  "long_description": "",
+  "difficulty": 1,
+  "topics": [],
+  "dependencies": [],
+  "hint": "",
+  "proverb_id": "",
+  "goal": {
+    "type": "test_pass",
+    "tests": [
+      "Test15Goroutines"
+    ]
+  },
+  "constraints": {
+    "editable_lines": [],
+    "forbidden_tokens": []
+  }
+}

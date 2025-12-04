@@ -1,0 +1,21 @@
+{
+  "id": "23_ginkgo",
+  "title": "Hierarchical Tests",
+  "description": "Use Ginkgo and Gomega to organize test suites.",
+  "long_description": "",
+  "difficulty": 1,
+  "topics": [],
+  "dependencies": [],
+  "hint": "",
+  "proverb_id": "",
+  "goal": {
+    "type": "test_pass",
+    "tests": [
+      "Test23Ginkgo"
+    ]
+  },
+  "constraints": {
+    "editable_lines": [],
+    "forbidden_tokens": []
+  }
+}

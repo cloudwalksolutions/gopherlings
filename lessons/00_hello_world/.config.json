@@ -1,0 +1,19 @@
+{
+  "id": "00_hello_world",
+  "title": "Hello, world",
+  "description": "Fix the code to print the classic greeting.",
+  "long_description": "This is your first Go program. Your task is to fix the code so it prints 'Hello, world' using fmt.Println. This lesson teaches you how Go programs are structured and how the main function works.",
+  "difficulty": 1,
+  "topics": ["basics", "printing"],
+  "dependencies": [],
+  "hint": "Use fmt.Println to print a message to stdout.",
+  "proverb_id": "zero_value",
+  "goal": {
+    "type": "test_pass",
+    "tests": ["TestHello"]
+  },
+  "constraints": {
+    "editable_lines": ["6"],
+    "forbidden_tokens": []
+  }
+}

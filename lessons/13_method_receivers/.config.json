@@ -1,0 +1,21 @@
+{
+  "id": "13_method_receivers",
+  "title": "Method Receivers",
+  "description": "Add a method to your struct.",
+  "long_description": "",
+  "difficulty": 1,
+  "topics": [],
+  "dependencies": [],
+  "hint": "",
+  "proverb_id": "",
+  "goal": {
+    "type": "test_pass",
+    "tests": [
+      "Test13MethodReceivers"
+    ]
+  },
+  "constraints": {
+    "editable_lines": [],
+    "forbidden_tokens": []
+  }
+}

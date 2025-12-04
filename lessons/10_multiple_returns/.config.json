@@ -1,0 +1,21 @@
+{
+  "id": "10_multiple_returns",
+  "title": "Multiple Returns",
+  "description": "Return two values from a function.",
+  "long_description": "",
+  "difficulty": 1,
+  "topics": [],
+  "dependencies": [],
+  "hint": "",
+  "proverb_id": "",
+  "goal": {
+    "type": "test_pass",
+    "tests": [
+      "Test10MultipleReturns"
+    ]
+  },
+  "constraints": {
+    "editable_lines": [],
+    "forbidden_tokens": []
+  }
+}

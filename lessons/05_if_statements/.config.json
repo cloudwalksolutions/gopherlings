@@ -1,0 +1,19 @@
+{
+  "id": "05_if_statements",
+  "title": "If Statements",
+  "description": "Use if/else to control flow based on input.",
+  "long_description": "This lesson teaches the basic use of if/else statements in Go, using modulo to determine even/odd values.",
+  "difficulty": 2,
+  "topics": ["if", "else", "modulo", "control flow"],
+  "dependencies": ["04_structs"],
+  "hint": "Use n % 2 == 0 to check evenness.",
+  "proverb_id": "clear_better_than_clever",
+  "goal": {
+    "type": "test_pass",
+    "tests": ["TestEvenOdd"]
+  },
+  "constraints": {
+    "editable_lines": ["7"],
+    "forbidden_tokens": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "11_error_values",
+  "title": "Error Values",
+  "description": "Handle an error return in your function.",
+  "long_description": "",
+  "difficulty": 1,
+  "topics": [],
+  "dependencies": [],
+  "hint": "",
+  "proverb_id": "",
+  "goal": {
+    "type": "test_pass",
+    "tests": [
+      "Test11ErrorValues"
+    ]
+  },
+  "constraints": {
+    "editable_lines": [],
+    "forbidden_tokens": []
+  }
+}

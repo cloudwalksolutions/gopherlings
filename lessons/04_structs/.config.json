@@ -1,0 +1,19 @@
+{
+  "id": "04_structs",
+  "title": "Structs",
+  "description": "Define a struct and use its fields.",
+  "long_description": "This lesson introduces Go structs: how to define them, instantiate them, and access fields using dot notation.",
+  "difficulty": 2,
+  "topics": ["structs"],
+  "dependencies": ["03_types"],
+  "hint": "Define a struct with two fields: name and age.",
+  "proverb_id": "the_bigger_the_interface",
+  "goal": {
+    "type": "test_pass",
+    "tests": ["TestStructs"]
+  },
+  "constraints": {
+    "editable_lines": ["6", "10"],
+    "forbidden_tokens": []
+  }
+}

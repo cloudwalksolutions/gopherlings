@@ -1,0 +1,21 @@
+{
+  "id": "09_slices_and_maps",
+  "title": "Slices \u0026 Maps",
+  "description": "Manipulate a slice and a map.",
+  "long_description": "",
+  "difficulty": 1,
+  "topics": [],
+  "dependencies": [],
+  "hint": "",
+  "proverb_id": "",
+  "goal": {
+    "type": "test_pass",
+    "tests": [
+      "Test09SlicesAndMaps"
+    ]
+  },
+  "constraints": {
+    "editable_lines": [],
+    "forbidden_tokens": []
+  }
+}

@@ -1,0 +1,13 @@
+package main
+
+import "fmt"
+
+type user struct {
+	name string
+	age  int
+}
+
+func main() {
+	user := user{name: "Alice", age: 30}
+	fmt.Printf("User: %s, Age: %d\n", user.name, user.age)
+}

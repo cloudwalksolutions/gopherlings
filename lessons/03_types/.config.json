@@ -1,0 +1,19 @@
+{
+  "id": " "03_types",
+  "title": "Types",
+  "description": "Fix the type mismatch and print the correct output.",
+  "long_description": "Go has static typing. This lesson introduces type declarations and infers types, but also shows how the compiler helps catch mistakes.",
+  "difficulty": 2,
+  "topics": ["types", "static typing"],
+  "dependencies": ["02_functions"],
+  "hint": "Make sure the type of the variable matches the assigned value.",
+  "proverb_id": "make_zero_value_useful",
+  "goal": {
+    "type": "test_pass",
+    "tests": ["TestTypes"]
+  },
+  "constraints": {
+    "editable_lines": ["7"],
+    "forbidden_tokens": []
+  }
+}

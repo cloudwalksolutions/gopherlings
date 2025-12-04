@@ -1,0 +1,21 @@
+{
+  "id": "16_channels",
+  "title": "Channels",
+  "description": "Use channels to coordinate goroutines.",
+  "long_description": "",
+  "difficulty": 1,
+  "topics": [],
+  "dependencies": [],
+  "hint": "",
+  "proverb_id": "",
+  "goal": {
+    "type": "test_pass",
+    "tests": [
+      "Test16Channels"
+    ]
+  },
+  "constraints": {
+    "editable_lines": [],
+    "forbidden_tokens": []
+  }
+}

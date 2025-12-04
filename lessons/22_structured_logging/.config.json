@@ -1,0 +1,21 @@
+{
+  "id": "22_structured_logging",
+  "title": "Structured Logging",
+  "description": "Log with zerolog using structured data.",
+  "long_description": "",
+  "difficulty": 1,
+  "topics": [],
+  "dependencies": [],
+  "hint": "",
+  "proverb_id": "",
+  "goal": {
+    "type": "test_pass",
+    "tests": [
+      "Test22StructuredLogging"
+    ]
+  },
+  "constraints": {
+    "editable_lines": [],
+    "forbidden_tokens": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "01_variables",
+  "title": "Variables",
+  "description": "Fix the variable declarations and print their sum.",
+  "long_description": "This lesson introduces Go's short declaration syntax (:=), type inference, and basic arithmetic. Declare two variables and print their sum.",
+  "difficulty": 1,
+  "topics": ["variables", "short-decl", "arithmetic"],
+  "dependencies": ["00_hello_world"],
+  "hint": "Use := to declare variables and assign values.",
+  "proverb_id": "clear_better_than_clever",
+  "goal": {
+    "type": "test_pass",
+    "tests": ["TestSum"]
+  },
+  "constraints": {
+    "editable_lines": ["6", "7"],
+    "forbidden_tokens": []
+  }
+}

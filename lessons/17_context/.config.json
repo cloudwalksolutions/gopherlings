@@ -1,0 +1,21 @@
+{
+  "id": "17_context",
+  "title": "Context API",
+  "description": "Cancel goroutines using context.WithCancel.",
+  "long_description": "",
+  "difficulty": 1,
+  "topics": [],
+  "dependencies": [],
+  "hint": "",
+  "proverb_id": "",
+  "goal": {
+    "type": "test_pass",
+    "tests": [
+      "Test17Context"
+    ]
+  },
+  "constraints": {
+    "editable_lines": [],
+    "forbidden_tokens": []
+  }
+}
